@@ -1,5 +1,6 @@
-node_modules/
-dist/
+**/node_modules/
+packages/*/dist
+*.tsbuildinfo
 .DS_Store
 *.log
 .env

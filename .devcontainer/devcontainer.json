@@ -18,16 +18,14 @@
         "eslint.validate": [
           "javascript",
           "javascriptreact",
-          "vue"
+          "typescript",
+          "typescriptreact"
         ],
         "files.eol": "\n",
         "files.trimTrailingWhitespace": true
       },
       "extensions": [
         "dbaeumer.vscode-eslint",
-        "vue.volar",
-        "vue.vscode-typescript-vue-plugin",
-        "bradlc.vscode-tailwindcss",
         "esbenp.prettier-vscode"
       ]
     }
@@ -37,8 +35,8 @@
   "forwardPorts": [3000, 3001],
 
   // Use 'postCreateCommand' to run commands after the container is created.
-  // Install Vercel CLI and project dependencies
-  "postCreateCommand": "npm install -g vercel@latest && npm install",
+  // Install the 64tass assembler and project dependencies
+  "postCreateCommand": "sudo apt-get update && sudo apt-get install -y 64tass && npm install",
 
   // Comment out to connect as root instead. More info: https://aka.ms/vscode-remote/containers/non-root.
   "remoteUser": "node",

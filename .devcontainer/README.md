@@ -5,10 +5,10 @@ This project includes a VS Code/Cursor dev container configuration for consisten
 ## What's Included
 
 - **Node.js 20** (LTS)
-- **npm** (comes with Node.js)
-- **Vercel CLI** (installed globally via postCreateCommand)
+- **npm** (comes with Node.js, used for workspaces across `packages/*`)
+- **64tass** (6502 assembler, installed globally via postCreateCommand)
 - **Git** (for version control)
-- **Vue.js extensions** (Volar, ESLint, Prettier)
+- **TypeScript/ESLint/Prettier extensions**
 
 ## Getting Started
 
@@ -18,8 +18,8 @@ This project includes a VS Code/Cursor dev container configuration for consisten
 
 2. **Wait for Setup**:
    - The container will build automatically
-   - Dependencies will install via `npm install`
-   - Vercel CLI will be installed globally
+   - `64tass` will be installed via apt
+   - Dependencies for both workspace packages will install via `npm install`
 
 3. **Set Up Environment Variables**:
    - Create `.env.local` in the project root:
@@ -29,14 +29,14 @@ This project includes a VS Code/Cursor dev container configuration for consisten
 
 4. **Start Development**:
    ```bash
-   npm run dev:api
+   npm run dev
    ```
 
 ## Port Forwarding
 
 Ports `3000` and `3001` are automatically forwarded, so you can access:
 - Frontend: `http://localhost:3000`
-- API: `http://localhost:3000/api/*`
+- Backend API: `http://localhost:3001/api/*` (also proxied through the frontend dev server at `http://localhost:3000/api/*`)
 
 ## Notes
 
